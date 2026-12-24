@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Philosophy",
+  "discipline": "Philosophy",
+  "volume": 2,
+  "repository": "dragonfly-philosophy-2",
+  "previous_volume": "dragonfly-philosophy",
+  "active_until_full": "dragonfly-philosophy",
+  "next_volume": "dragonfly-philosophy-2",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
