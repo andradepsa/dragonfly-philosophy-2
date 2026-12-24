@@ -1,2 +1,3 @@
-# dragonfly-philosophy-2
-Dragonfly Philosophy volume 2, next volume when dragonfly-philosophy fills 1 GB. Old volume stays called.
+# Dragonfly Philosophy volume 2
+
+Next volume, created 2026-12-24 by andradepsageral2@gmail.com by order of Paulo. Old volume dragonfly-philosophy stays called and in use until it fills 1 GB. Then this volume becomes active. Nothing moved or deleted. Central: https://github.com/andradepsa/dragonfly
