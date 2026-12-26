@@ -1,11 +1,13 @@
 {
   "project": "Dragonfly Philosophy",
   "discipline": "Philosophy",
+  "disciplines": [
+    "Philosophy"
+  ],
+  "discipline_code": "phi2",
   "volume": 2,
   "repository": "dragonfly-philosophy-2",
-  "previous_volume": "dragonfly-philosophy",
-  "active_until_full": "dragonfly-philosophy",
-  "next_volume": "dragonfly-philosophy-2",
+  "site_base": "https://andradepsa.github.io/dragonfly-philosophy-2",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
